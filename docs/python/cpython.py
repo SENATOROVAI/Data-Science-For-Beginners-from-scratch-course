@@ -101,7 +101,7 @@ print("Интерпретатор:", sys.executable)
 # **11. Какая команда используется для запуска файла с помощью CPython?**
 
 #
-# python file.pyВ Windows можно также использовать лаунчер py file.py, в Linux/macOS - python3 file.py.
+# python file.py В Windows можно также использовать лаунчер py file.py, в Linux/macOS - python3 file.py.
 
 # **12. Можно ли запускать текстовые файлы через интерпретатор Python? Почему?**
 
@@ -196,8 +196,7 @@ print("Файлов .c:", len(c_sources))
 # Создала файл example.txt с содержимым:
 # python
 # print("Hello from CPython!")
-# и запустила:
-# python example.txt
+# и запустила: example.txt
 #
 
 # **Результат:** на экран выведено Hello from CPython!.
@@ -208,12 +207,10 @@ print("Файлов .c:", len(c_sources))
 
 # ## Задание 4. Установка и использование PyPy
 #
-# 1. Скачала с https://pypy.org/download.html архив **PyPy3.11 для Windows 64 bit**.
+# 1. Скачала с https://pypy.org/download.html архив **PyPy3.12 для Windows 64 bit**.
 # 2. Распаковала его в отдельную папку.
 # 3. Создала файл example_pypy.py: print("Hello from PyPy!")
-#
 # 4. Запустила: pypy example_pypy.py
-# ```
 
 # **Результат:** на экран выведено Hello from PyPy!. Команда pypy --version показывает версию Python 3.12 и PyPy 8.1.
 
