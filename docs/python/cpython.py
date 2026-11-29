@@ -101,7 +101,11 @@ print("Интерпретатор:", sys.executable)
 # **11. Какая команда используется для запуска файла с помощью CPython?**
 
 #
-# python file.py В Windows можно также использовать лаунчер py file.py, в Linux/macOS - python3 file.py.
+# ```bash
+# python file.py
+# ```
+#
+# В Windows можно также использовать лаунчер `py file.py`, в Linux/macOS — `python3 file.py`.
 
 # **12. Можно ли запускать текстовые файлы через интерпретатор Python? Почему?**
 
@@ -193,11 +197,17 @@ print("Файлов .c:", len(c_sources))
 
 # ## Задание 3. Запуск файла с помощью CPython
 #
-# Создала файл example.txt с содержимым:
-# python
-# print("Hello from CPython!")
-# и запустила: example.txt
+# Создала в папке C:\Users\evg_t\OneDrive\Desktop\cpython_test файл example.txt с содержимым:
 #
+# ```python
+# print("Hello from CPython!")
+# ```
+#
+# и запустила его в `cmd`:
+#
+# ```bat
+# "C:\anaconda3\python.exe" example.txt
+# ```
 
 # **Результат:** на экран выведено Hello from CPython!.
 #
