@@ -1,0 +1,34 @@
+name: SENATOROV
+channels:
+  - defaults
+dependencies:
+  - blas=1.0=openblas
+  - bzip2=1.0.8=h80987f9_6
+  - ca-certificates=2026.11.5=h59cdc77_0
+  - libcxx=23.1.4=he82aabc_1
+  - libexpat=2.10.0=h50f4ffc_0
+  - libffi=3.4.8=h4a3ca97_3
+  - libgfortran=15.2.0=h09d7db9_2
+  - libgfortran5=15.2.0=hb654fa1_2
+  - libopenblas=0.3.34=h7813bb4_0
+  - libzlib=1.3.2=hb4cf58c_0
+  - llvm-openmp=23.1.4=h54618c0_0
+  - ncurses=6.6=h2f07c83_0
+  - numpy=2.5.4=py312hd8d2248_0
+  - numpy-base=2.5.4=py312hb4b2851_0
+  - openssl=3.5.9=ha0b305a_0
+  - packaging=26.3=py312hca03da5_0
+  - pandas=3.1.0=py312heb7d0cc_0
+  - pip=26.2.2=pyhc872135_0
+  - python=3.12.16=h64886fc_0
+  - python-dateutil=4.0.0=py312hca03da5_0
+  - python-tzdata=2026.6=pyhd3eb1b0_0
+  - readline=8.3=h0b18652_0
+  - setuptools=84.2.1=py312hca03da5_0
+  - sqlite=3.54.1=h1cce5ff_0
+  - tk=8.6.15=hcd8a7d5_0
+  - tzdata=2026c=he532380_0
+  - wheel=0.48.0=py312hca03da5_0
+  - xz=5.8.4=h9596fca_0
+  - zlib=1.3.2=hb4cf58c_0
+  
