@@ -194,6 +194,7 @@ This repository is designed for:
 
 #### https://SenatorovAI.com
 ###  https://t.me/RuslanSenatorov
+###  https://t.me/SENATOROVAI
 ---
 
 ⭐ If this project helps you — give it a star!
