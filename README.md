@@ -193,7 +193,8 @@ This repository is designed for:
 ## 📬 Contact
 
 #### https://SenatorovAI.com
-
+###  https://t.me/RuslanSenatorov
+###  https://t.me/SENATOROVAI
 ---
 
 ⭐ If this project helps you — give it a star!
