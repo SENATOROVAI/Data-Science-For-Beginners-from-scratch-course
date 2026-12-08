@@ -227,7 +227,7 @@
 
 # ### 1. Какая команда конвертирует файл из .ipynb в .py?
 
-# - У нас в pre-commit jupytext
+# - У нас в pre-commit jupytext. jupytext --to py:light файл.ipynb
 
 # ### 2. Что такое пакетный менеджер? Каким вы пользуетесь — conda или pip? Какой лучше использовать в data science?
 
