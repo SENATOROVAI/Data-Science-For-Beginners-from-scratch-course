@@ -105,6 +105,7 @@
 # ### Задание 4. Установка и использование PyPy
 # * Установка: `conda create -n pypy -c conda-forge pypy -y`, затем `conda activate pypy` (через Homebrew на macOS 12 пакет не собирается)
 # * Версия (`pypy3 --version`): `Python 3.9.18 | packaged by conda-forge | [PyPy 7.3.15 with GCC Clang 16.0.6]`
+# * Запуск файла `example_pypy.py` (код `print("Hello from PyPy!")`) командой `pypy3 example_pypy.py`: вывод `Hello from PyPy!`
 #
 # ### Задание 5. Сравнение производительности CPython и PyPy
 # * Скрипт `performance_test.py` из условия (цикл на 10 000 000 итераций), результат у обоих интерпретаторов одинаковый: `Result: 49999995000000`
