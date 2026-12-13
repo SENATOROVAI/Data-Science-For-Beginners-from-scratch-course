@@ -9,9 +9,9 @@ Python, математика, статистика и машинное обуч�
 
 ## Задания
 
-| № | Задание | Issue | Решение |
-|---|---------|-------|---------|
-| 8 | Первый вклад в Open Source | [intro-cs#8](https://github.com/SENATOROVAI/intro-cs/issues/8) | [docs/github](docs/github) |
+| Задание | Issue | Файлы | Статус |
+|---------|-------|-------|--------|
+| Первый вклад в Open Source | [intro-cs#8](https://github.com/SENATOROVAI/intro-cs/issues/8) | [docs/github](docs/github) | ✅ выполнено |
 
 ## Быстрый старт
 
@@ -37,6 +37,7 @@ pre-commit install
 ├── AUTHORS.md
 ├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md
+├── CONTRIBUTING.md
 ├── SECURITY.md
 ├── LICENSE
 └── README.md
@@ -56,9 +57,14 @@ pre-commit install
 3. Закоммитьте изменения, по одному файлу задачи на коммит.
 4. Откройте pull request с `Closes #<номер>` в описании.
 
+Правила участия — в [CONTRIBUTING.md](CONTRIBUTING.md).
 Авторы и благодарности — в [AUTHORS.md](AUTHORS.md).
 Правила поведения — в [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+Как сообщить об уязвимости — в [SECURITY.md](SECURITY.md).
+История изменений — в [CHANGELOG.md](CHANGELOG.md).
 
 ## Лицензия
 
-Проект распространяется по лицензии <лицензия>, см. [LICENSE](LICENSE).
+Проект распространяется по лицензии MIT, см. [LICENSE](LICENSE).
+
+См. также: [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [SECURITY.md](SECURITY.md) · [CHANGELOG.md](CHANGELOG.md) · [AUTHORS.md](AUTHORS.md)
