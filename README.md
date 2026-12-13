@@ -1,6 +1,6 @@
 # Data Science For Beginners 🚀
 
-[![CI](https://github.com/aisulu-kanatova/Data-Science-For-Beginners-from-scratch-course/actions/workflows/pre-commit.yml/badge.svg)](https://github.com/aisulu-kanatova/Data-Science-For-Beginners-from-scratch-course/actions)
+[![CI](https://github.com/aisulu-kanatova/Data-Science-For-Beginners-from-scratch-course/actions/workflows/pre-commit.yaml/badge.svg)](https://github.com/aisulu-kanatova/Data-Science-For-Beginners-from-scratch-course/actions)
 [![Python](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
@@ -26,16 +26,20 @@ pre-commit install
 
 ## Структура репозитория
 
-```
+```text
+├── .github/
+│   └── workflows/
+│       ├── claude-routine.yml # пересылка PR на ревью
+│       └── pre-commit.yaml    # CI-проверки
 ├── docs/
 │   └── github/
-│       ├── quiz.ipynb        # тест по GitHub
-│       ├── quiz.py           # парный файл (jupytext)
-│       ├── opensource.ipynb  # анализ open source проекта
+│       ├── quiz.ipynb         # тест по GitHub
+│       ├── quiz.py            # парный файл (jupytext)
+│       ├── opensource.ipynb   # анализ open source проекта
 │       └── opensource.py
-├── .pre-commit-config.yaml   # линтеры и проверки
+├── .pre-commit-config.yaml    # линтеры и проверки
 ├── AUTHORS.md
-├── CHANGELOG.md
+├── CODEOWNERS
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── SECURITY.md
@@ -67,4 +71,4 @@ pre-commit install
 
 Проект распространяется по лицензии MIT, см. [LICENSE](LICENSE).
 
-См. также: [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [SECURITY.md](SECURITY.md) · [CHANGELOG.md](CHANGELOG.md) · [AUTHORS.md](AUTHORS.md)
+См. также: [CONTRIBUTING.md](CONTRIBUTING.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) · [SECURITY.md](SECURITY.md) · [CHANGELOG.md](CHANGELOG.md) · [AUTHORS.md](AUTHORS.md) · [LICENSE](LICENSE)
