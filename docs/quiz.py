@@ -4,8 +4,7 @@
 #  при нажатии правой кнопкой мыши на коммит?
 # посмотреть какие коммиты были совершены или
 # убедиться что коммит отправился
-#  Checkout commit, Reorder commit, Revert Changes in commit,
-# create branch in commit, Create tag, Cherry-pick commit, Copy SHA
+#  Checkout commit, Reorder commit, Revert Changes in commit , create branch in commit, Create tag, Cherry-pick commit, Copy SHA
 #
 # 1.1. Где взять ссылку на коммит? Куда её отправлять?
 # History Найди нужный коммит и нажми на иконку копирования
@@ -189,7 +188,7 @@
 # а) зелёное — то, что пришло с GitHub, синее — локальные изменения;
 # б) синее — то, что пришло с GitHub, зелёное — локальные изменения.
 #
-# answer: b
+# answer: a
 # 26. Если мы работаем в одном файле, можно ли
 #  принять pull после того,
 #  как спрятали свои изменения в stash?
