@@ -211,3 +211,5 @@ Hobbies: Outdoor activities, nature trips, extreme activities.
 • GitHub: https://github.com/qwheel
 • Kaggle: https://www.kaggle.com/alizhantleuov
 • ODS.AI: https://ods.ai/users/xc574512892f7
+
+https://t.me/RuslanSenatorov
