@@ -197,4 +197,6 @@ This repository is designed for:
 ---
 [Telegram-канал Руслана Сенатора](https://t.me/RuslanSenatorov)
 
+[Telegram-канал SENATOROVAI](https://t.me/SENATOROVAI)
+
 ⭐ If this project helps you — give it a star!
