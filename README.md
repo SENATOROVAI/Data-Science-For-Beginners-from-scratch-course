@@ -195,5 +195,6 @@ This repository is designed for:
 #### https://SenatorovAI.com
 
 ---
+[Telegram-канал Руслана Сенатора](https://t.me/RuslanSenatorov)
 
 ⭐ If this project helps you — give it a star!
