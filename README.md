@@ -8,15 +8,17 @@
 
 ## Задания
 
-| Задание | Описание | Решение |
-| ------- | -------- | ------- |
-| [intro-cs#8](https://github.com/SENATOROVAI/intro-cs/issues/8) | Вклад в open source | [quiz](docs/github/quiz.ipynb), [opensource](docs/github/opensource.ipynb) |
+| Задание | Issue | Файлы | Статус |
+| ------- | ----- | ----- | ------ |
+| Вклад в open source | [intro-cs#8](https://github.com/SENATOROVAI/intro-cs/issues/8) | [quiz](docs/github/quiz.ipynb), [opensource](docs/github/opensource.ipynb) | На ревью |
 
 ## Быстрый старт
 
 ```bash
 git clone https://github.com/SENATOROVAI/Data-Science-For-Beginners-from-scratch-course.git
 cd Data-Science-For-Beginners-from-scratch-course
+python -m venv .venv
+source .venv/bin/activate
 pip install pre-commit
 pre-commit install
 pre-commit run --all-files
@@ -24,12 +26,13 @@ pre-commit run --all-files
 
 ## Структура репозитория
 
-| Путь | Что внутри |
-| ---- | ---------- |
-| `docs/` | Документация и ответы на задания |
-| `projects/` | Учебные проекты |
-| `scripts/` | Вспомогательные скрипты |
-| `tests/` | Тесты |
+```text
+.
+├── docs/       # документация и ответы на задания
+├── projects/   # учебные проекты
+├── scripts/    # вспомогательные скрипты
+└── tests/      # тесты
+```
 
 ## Стандарты кода
 
