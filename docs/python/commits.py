@@ -38,5 +38,5 @@
 
 # 6. docs(issues): fix some document
 
-# 7. fix: fixed bag
+# 7. fix: fixed bug
 # Fixes #5
