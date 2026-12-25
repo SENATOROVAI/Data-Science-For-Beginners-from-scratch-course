@@ -26,7 +26,7 @@
 
 # # Для каждого сценария сделайте учебный коммит с сообщением по стандарту Conventional Commits. Сообщения коммитов также запишите в commits.ipynb под номером вопроса.
 
-# 2. fix: fixed bag
+# 2. fix: fixed bug
 
 # 3. feat: add function
 
