@@ -13,7 +13,7 @@
 # ```
 
 # %% [markdown]
-# ### 2. Как просмотреть список всех сохранённых (стэшей)?
+# ### 2. Как просмотреть список всех сохранённых изменений (стэшей)?
 #
 # ```bash
 # git stash list
@@ -123,19 +123,22 @@
 # ### 14.  Сохраните текущие изменения в стэш с названием SENATOROV ver1.
 
 # %% [markdown]
-# ![alt text](<Снимок экрана 2026-12-27 201631.png>)
+# ![alt text](stash_save_ver1.png)
 
 # %% [markdown]
 # ### 15. Внесите любые изменения в репозиторий и сохраните второй стэш с названием SENATOROV ver2.
 
 # %% [markdown]
+# ![alt text](stash_save_ver2.png)
+
+# %% [markdown]
 # ### 16. Восстановите стэш SENATOROV ver1.
 
 # %% [markdown]
-# ![alt text](<Снимок экрана 2026-12-27 204149.png>)
+# ![alt text](stash_apply_ver1.png)
 
 # %% [markdown]
 # ### 17. Удалите все стэши.
 
 # %% [markdown]
-# ![alt text](<Снимок экрана 2026-12-27 204404.png>)
+# ![alt text](stash_clear.png)
